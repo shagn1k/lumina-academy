@@ -4,7 +4,7 @@ import { courses } from '../data/courses.js'
 function Courses() {
   return (
     <section className="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.14)_1px,transparent_1px)] [background-size:18px_18px]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,211,102,0.14)_1px,transparent_1px)] [background-size:18px_18px]" />
       <div className="absolute inset-0 bg-gradient-to-b from-white via-white/75 to-white" />
 
       <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -26,7 +26,7 @@ function Courses() {
         <div className="mt-10 flex justify-center">
           <a
             href="#"
-            className="inline-flex items-center justify-center rounded-md bg-blue-700 px-7 py-3 text-sm font-bold text-white shadow-[0_12px_24px_rgba(29,78,216,0.22)] transition hover:bg-blue-800"
+            className="inline-flex items-center justify-center rounded-md bg-green-600 px-7 py-3 text-sm font-bold text-white shadow-[0_12px_24px_rgba(22,163,74,0.22)] transition hover:bg-green-700"
           >
             Explore All Courses
           </a>

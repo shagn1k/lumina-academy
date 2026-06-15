@@ -9,10 +9,10 @@ function Navbar() {
       >
         <a
           href="#"
-          className="flex items-center gap-2 text-base font-bold text-blue-700 lg:text-lg"
+          className="flex items-center gap-2 text-base font-bold text-green-600 lg:text-lg"
           aria-label="Lumina Academy home"
         >
-          <span className="flex h-5 w-5 items-center justify-center text-blue-700">
+          <span className="flex h-5 w-5 items-center justify-center text-green-600">
             <svg
               aria-hidden="true"
               viewBox="0 0 24 24"
@@ -29,9 +29,9 @@ function Navbar() {
             <a
               key={link}
               href="#"
-              className={`transition hover:text-blue-700 ${
+              className={`transition hover:text-green-600 ${
                 link === 'Home'
-                  ? 'border-b-2 border-blue-700 pb-1 text-blue-700'
+                  ? 'border-b-2 border-green-600 pb-1 text-green-600'
                   : ''
               }`}
             >
@@ -42,7 +42,7 @@ function Navbar() {
 
         <a
           href="#"
-          className="rounded-md bg-blue-700 px-4 py-2 text-sm font-bold text-white shadow-[0_8px_18px_rgba(29,78,216,0.25)] transition hover:bg-blue-800 sm:px-5"
+          className="rounded-md bg-green-600 px-4 py-2 text-sm font-bold text-white shadow-[0_8px_18px_rgba(22,163,74,0.25)] transition hover:bg-green-700 sm:px-5"
         >
           Join Now
         </a>

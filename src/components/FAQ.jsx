@@ -4,7 +4,7 @@ import { faqs } from '../data/landingPage.js'
 function FAQ() {
   return (
     <section className="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.1)_1px,transparent_1px)] [background-size:18px_18px]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,211,102,0.1)_1px,transparent_1px)] [background-size:18px_18px]" />
       <div className="absolute inset-0 bg-gradient-to-b from-white via-white/80 to-white" />
 
       <div className="relative mx-auto w-full max-w-4xl px-5 sm:px-8">
@@ -27,7 +27,7 @@ function FAQ() {
                 {faq.question}
                 <HiChevronDown
                   aria-hidden="true"
-                  className="h-5 w-5 shrink-0 text-blue-700 transition group-open:rotate-180"
+                  className="h-5 w-5 shrink-0 text-green-600 transition group-open:rotate-180"
                 />
               </summary>
               <p className="mt-4 text-sm leading-7 text-slate-600">

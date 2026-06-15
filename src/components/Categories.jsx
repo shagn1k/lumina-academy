@@ -3,7 +3,7 @@ import { categories } from '../data/landingPage.js'
 function Categories() {
   return (
     <section className="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.12)_1px,transparent_1px)] [background-size:18px_18px]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,211,102,0.12)_1px,transparent_1px)] [background-size:18px_18px]" />
       <div className="absolute inset-0 bg-gradient-to-b from-white via-white/75 to-white" />
 
       <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -22,7 +22,7 @@ function Categories() {
             >
               <Icon
                 aria-hidden="true"
-                className="mx-auto h-10 w-10 text-blue-700 transition group-hover:scale-110"
+                className="mx-auto h-10 w-10 text-green-600 transition group-hover:scale-110"
               />
               <h3 className="mt-4 text-lg font-bold text-slate-950">
                 {title}

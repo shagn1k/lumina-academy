@@ -7,14 +7,14 @@ function MentorCard({ mentor }) {
         {mentor.initials}
       </div>
       <h3 className="text-xl font-bold text-slate-950">{mentor.name}</h3>
-      <p className="mt-1 text-sm font-bold text-blue-700">{mentor.role}</p>
+      <p className="mt-1 text-sm font-bold text-green-600">{mentor.role}</p>
       <p className="mt-2 text-xs font-semibold text-slate-500">
         {mentor.experience}
       </p>
       <a
         href="#"
         aria-label={`${mentor.name} profile`}
-        className="mt-4 text-slate-400 transition hover:text-blue-700"
+        className="mt-4 text-slate-400 transition hover:text-green-600"
       >
         <HiLink aria-hidden="true" className="h-5 w-5" />
       </a>

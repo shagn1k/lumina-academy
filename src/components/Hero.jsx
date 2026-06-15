@@ -1,13 +1,13 @@
 function Hero() {
   return (
     <section className="relative overflow-hidden bg-slate-50">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.16)_1px,transparent_1px)] [background-size:18px_18px]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,211,102,0.16)_1px,transparent_1px)] [background-size:18px_18px]" />
       <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/60 to-white/80" />
 
       <div className="relative mx-auto grid min-h-[calc(100vh-5rem)] w-full max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 md:grid-cols-[1.02fr_0.98fr] lg:px-10 lg:py-24">
         <div className="max-w-2xl">
-          <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-800 shadow-sm">
-            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-blue-700 text-[10px] text-white">
+          <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-green-200 bg-green-50 px-3 py-1.5 text-xs font-bold text-green-800 shadow-sm">
+            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-green-600 text-[10px] text-white">
               i
             </span>
             Number 1 Learning Platform
@@ -15,7 +15,7 @@ function Hero() {
 
           <h1 className="max-w-xl text-4xl font-black leading-[0.95] tracking-normal text-slate-950 sm:text-5xl lg:text-6xl">
             Learn From{' '}
-            <span className="text-blue-700">Industry Experts</span>
+            <span className="text-green-600">Industry Experts</span>
           </h1>
 
           <p className="mt-6 max-w-lg text-base leading-8 text-slate-700 sm:text-lg">
@@ -27,7 +27,7 @@ function Hero() {
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <a
               href="#"
-              className="inline-flex items-center justify-center gap-3 rounded-md bg-blue-700 px-7 py-4 text-sm font-bold text-white shadow-[0_12px_24px_rgba(29,78,216,0.28)] transition hover:bg-blue-800"
+              className="inline-flex items-center justify-center gap-3 rounded-md bg-green-600 px-7 py-4 text-sm font-bold text-white shadow-[0_12px_24px_rgba(22,163,74,0.28)] transition hover:bg-green-700"
             >
               Browse Courses
               <span aria-hidden="true" className="text-lg leading-none">
@@ -36,7 +36,7 @@ function Hero() {
             </a>
             <a
               href="#"
-              className="inline-flex items-center justify-center gap-3 rounded-md border border-slate-200 bg-white px-7 py-4 text-sm font-bold text-slate-900 shadow-sm transition hover:border-blue-200 hover:text-blue-700"
+              className="inline-flex items-center justify-center gap-3 rounded-md border border-slate-200 bg-white px-7 py-4 text-sm font-bold text-slate-900 shadow-sm transition hover:border-green-200 hover:text-green-600"
             >
               <span className="flex h-5 w-5 items-center justify-center rounded-full border-2 border-slate-900 text-[9px]">
                 ▶
@@ -53,8 +53,8 @@ function Hero() {
             </h2>
 
             <div className="grid grid-cols-2 gap-5">
-              <div className="rounded-md bg-blue-50 p-5">
-                <p className="text-4xl font-black leading-none text-blue-600">
+              <div className="rounded-md bg-green-50 p-5">
+                <p className="text-4xl font-black leading-none text-green-600">
                   50k+
                 </p>
                 <p className="mt-2 text-xs font-bold text-slate-500">
@@ -70,7 +70,7 @@ function Hero() {
                 </p>
               </div>
               <div className="rounded-md bg-slate-50 p-5">
-                <p className="text-4xl font-black leading-none text-violet-500">
+                <p className="text-4xl font-black leading-none text-emerald-500">
                   96%
                 </p>
                 <p className="mt-2 text-xs font-bold text-slate-500">
@@ -90,7 +90,7 @@ function Hero() {
 
           <aside className="absolute right-0 top-6 w-[230px] rotate-3 rounded-lg border border-slate-100 bg-white p-4 shadow-[0_18px_45px_rgba(15,23,42,0.13)] sm:right-[-6px] lg:right-[-24px]">
             <div className="mb-2 flex items-center gap-2">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-100 text-xs font-black text-blue-700">
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-green-100 text-xs font-black text-green-600">
                 SJ
               </div>
               <div>

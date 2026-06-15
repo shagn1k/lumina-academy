@@ -13,7 +13,7 @@ function CourseCard({ course }) {
           className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
         />
         {course.badge ? (
-          <span className="absolute left-4 top-4 rounded bg-white px-2.5 py-1 text-xs font-bold text-blue-700 shadow-sm">
+          <span className="absolute left-4 top-4 rounded bg-white px-2.5 py-1 text-xs font-bold text-green-600 shadow-sm">
             {course.badge}
           </span>
         ) : null}
@@ -28,7 +28,7 @@ function CourseCard({ course }) {
         </p>
 
         <div className="mt-5 flex items-center gap-3">
-          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-50 text-xs font-bold text-blue-700">
+          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-green-50 text-xs font-bold text-green-600">
             {mentorInitials}
           </div>
           <p className="text-sm font-bold text-slate-700">{course.mentor}</p>
@@ -53,7 +53,7 @@ function CourseCard({ course }) {
           </p>
           <a
             href="#"
-            className="inline-flex min-h-10 flex-1 items-center justify-center rounded-md bg-blue-700 px-4 text-sm font-bold text-white shadow-[0_10px_20px_rgba(29,78,216,0.18)] transition hover:bg-blue-800"
+            className="inline-flex min-h-10 flex-1 items-center justify-center rounded-md bg-green-600 px-4 text-sm font-bold text-white shadow-[0_10px_20px_rgba(22,163,74,0.18)] transition hover:bg-green-700"
           >
             Enroll Now
           </a>
