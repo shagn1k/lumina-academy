@@ -3,3 +3,7 @@ dist
 .npm-cache
 .env
 .env.local
+# Google Stitch reference files (optional)
+screen.png
+DESIGN.md
+code.html
