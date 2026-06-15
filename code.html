@@ -1,0 +1,668 @@
+<html lang="en"><head></head><body class="font-body-md text-on-background antialiased bg-pattern">```html
+
+
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumina Academy - Learn From Industry Experts</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#b1fff1",
+                      "on-surface-variant": "#434655",
+                      "tertiary-fixed": "#71f8e4",
+                      "on-tertiary-fixed": "#00201c",
+                      "outline-variant": "#c3c6d7",
+                      "tertiary": "#006056",
+                      "on-secondary-fixed": "#25005a",
+                      "tertiary-fixed-dim": "#4fdbc8",
+                      "on-secondary-fixed-variant": "#5a00c6",
+                      "on-secondary-container": "#fffbff",
+                      "surface-container-high": "#e2e8f8",
+                      "surface-container-low": "#f0f3ff",
+                      "primary": "#004ac6",
+                      "on-background": "#151c27",
+                      "surface-bright": "#f9f9ff",
+                      "primary-fixed": "#dbe1ff",
+                      "on-primary-fixed-variant": "#003ea8",
+                      "background": "#f9f9ff",
+                      "on-tertiary": "#ffffff",
+                      "outline": "#737686",
+                      "on-tertiary-fixed-variant": "#005048",
+                      "inverse-primary": "#b4c5ff",
+                      "on-surface": "#151c27",
+                      "on-primary-container": "#eeefff",
+                      "inverse-surface": "#2a313d",
+                      "surface-tint": "#0053db",
+                      "inverse-on-surface": "#ebf1ff",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#00174b",
+                      "on-error": "#ffffff",
+                      "surface-container": "#e7eefe",
+                      "secondary-fixed-dim": "#d2bbff",
+                      "secondary-container": "#8a4cfc",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "tertiary-container": "#007b6e",
+                      "surface-container-highest": "#dce2f3",
+                      "surface": "#f9f9ff",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "secondary": "#712ae2",
+                      "secondary-fixed": "#eaddff",
+                      "surface-variant": "#dce2f3",
+                      "error-container": "#ffdad6",
+                      "surface-dim": "#d3daea",
+                      "on-primary": "#ffffff",
+                      "primary-container": "#2563eb",
+                      "surface-container-lowest": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "xl": "64px",
+                      "gutter": "24px",
+                      "xs": "8px",
+                      "sm": "16px",
+                      "margin-mobile": "16px",
+                      "base": "4px",
+                      "md": "24px",
+                      "lg": "40px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Inter"],
+                      "headline-lg-mobile": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "label-md": ["Inter"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-sm": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                      "headline-lg-mobile": ["24px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                      "headline-lg": ["30px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                      "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                      "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                      "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                      "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                      "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                      "display-sm": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { background-color: #f9f9ff; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .bg-pattern {
+            background-image: radial-gradient(#dbe1ff 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 shadow-sm bg-surface/70 dark:bg-surface-container/70 backdrop-blur-xl">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-lg max-w-container-max mx-auto">
+<!-- Brand -->
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                Lumina Academy
+            </div>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center gap-md">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-md text-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">About</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-md text-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Contact</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-md text-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Sign In</a>
+</div>
+<!-- Trailing Action -->
+<button class="bg-primary text-on-primary px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-colors shadow-sm">
+                Join Now
+            </button>
+</div>
+</nav>
+<main class="pt-24 pb-xl">
+<!-- HERO SECTION -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl md:py-24 grid md:grid-cols-2 gap-xl items-center min-h-[819px]">
+<div class="flex flex-col gap-md z-10">
+<div class="inline-flex items-center gap-xs px-sm py-base bg-primary-fixed text-on-primary-fixed-variant rounded-full font-label-sm text-label-sm w-fit">
+<span class="material-symbols-outlined text-sm">stars</span> Number 1 Learning Platform
+                </div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight">
+                    Learn From <span class="text-primary">Industry Experts</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                    Accelerate your career with curated courses in tech, design, and business. Master new skills through interactive, project-based learning.
+                </p>
+<div class="flex flex-wrap gap-sm pt-xs">
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-colors shadow-md hover:shadow-lg flex items-center gap-xs">
+                        Browse Courses
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-surface-container-lowest text-on-surface px-lg py-sm rounded-lg font-label-md text-label-md border border-outline-variant hover:bg-surface-container transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined">play_circle</span>
+                        Watch Demo
+                    </button>
+</div>
+</div>
+<div class="relative h-[500px] hidden md:block">
+<!-- Decorative Elements -->
+<div class="absolute inset-0 bg-gradient-to-tr from-primary-fixed to-secondary-fixed opacity-30 rounded-full blur-3xl filter transform translate-x-10 translate-y-10"></div>
+<!-- Main Dashboard Card -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 glass-panel rounded-xl shadow-[0_12px_40px_rgba(0,0,0,0.08)] p-md z-20">
+<div class="flex justify-between items-center mb-md border-b border-outline-variant/30 pb-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Platform Impact</h3>
+<span class="material-symbols-outlined text-primary">monitoring</span>
+</div>
+<div class="grid grid-cols-2 gap-sm">
+<div class="bg-surface-container/50 p-sm rounded-lg">
+<div class="font-display-sm text-display-sm text-primary">50k+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Learners</div>
+</div>
+<div class="bg-surface-container/50 p-sm rounded-lg">
+<div class="font-display-sm text-display-sm text-tertiary-container">4.9</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Avg Rating</div>
+</div>
+<div class="bg-surface-container/50 p-sm rounded-lg">
+<div class="font-display-sm text-display-sm text-secondary-container">96%</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Completion</div>
+</div>
+<div class="bg-surface-container/50 p-sm rounded-lg">
+<div class="font-display-sm text-display-sm text-on-surface">1.2k</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Sessions</div>
+</div>
+</div>
+</div>
+<!-- Floating Testimonial 1 -->
+<div class="absolute top-10 right-0 w-64 glass-panel rounded-lg shadow-lg p-sm z-30 transform rotate-3 animate-pulse" style="animation-duration: 4s;">
+<div class="flex items-center gap-xs mb-xs">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold text-xs">SJ</div>
+<div class="font-label-sm text-label-sm font-bold">Sarah Johnson</div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-tight">"The AI Bootcamp completely transformed my career trajectory."</p>
+</div>
+<!-- Floating Testimonial 2 -->
+<div class="absolute bottom-10 left-0 w-56 glass-panel rounded-lg shadow-lg p-sm z-30 transform -rotate-2 animate-pulse" style="animation-duration: 5s; animation-delay: 1s;">
+<div class="flex items-center gap-xs mb-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary-container font-bold text-xs">DK</div>
+<div class="font-label-sm text-label-sm font-bold">Daniel Kim</div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-tight">"Incredible mentors and practical projects."</p>
+</div>
+</div>
+</section>
+<!-- COURSES SECTION -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Explore Popular Courses</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Hand-picked programs designed to build highly sought-after skills.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Course 1 -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.08)] transition-all duration-300 group flex flex-col border border-outline-variant/20 hover:-translate-y-1">
+<div class="relative h-48 overflow-hidden bg-surface-dim">
+<img alt="A modern laptop screen displaying lines of code in a dark theme editor, placed on a clean wooden desk with soft, natural light filtering in, creating a focused and professional tech learning environment." class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A high-quality, modern photograph of a laptop displaying complex web development code on a dark-themed IDE. The laptop rests on a sleek, minimalist desk setup with ambient lighting casting a cool, tech-focused glow. The overall mood is intellectual, structured, and professional, aligning perfectly with a premium learning platform's aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCjptaSywn_YYqxw04xmbjS4ddQhAUI_7mUW5_o4Zox1CIY4liof0EtOtLgRhn9jBZonq1F28lNjkbmewVUUcnHySKCs1Yw1w4eOg0Odo0k59d4LkCvOktyNwHzDsR1uSaYrMZ6rLOv61yBPgn-J0_vefyuwftpsWOaxjgofDe-ZgKcUmm1oVkwTj6k1Hj4IHF8vfy3J-yDrAYweVfRRDh0arkofveRYPhrbUi7-HyffNofEB85XouwuH_nuqIvZpy4zJHt0fX_w"/>
+<div class="absolute top-sm left-sm bg-surface-container-lowest text-primary px-xs py-1 rounded text-xs font-bold shadow-sm">Development</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface leading-tight">Full Stack Web Development</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-md flex-grow">Master frontend and backend technologies to build scalable web applications from scratch.</p>
+<div class="flex items-center gap-xs mb-md pb-md border-b border-outline-variant/20">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold text-xs">DM</div>
+<span class="font-label-sm text-label-sm text-on-surface">David Miller</span>
+</div>
+<div class="flex justify-between items-center mb-md text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 12 Weeks</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-tertiary-container">star</span> 4.8 (2.1k)</span>
+</div>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-headline-lg text-headline-lg text-on-surface">₹4,999</span>
+<button class="bg-primary-container text-on-primary-container px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors w-full ml-sm text-center">Enroll Now</button>
+</div>
+</div>
+</div>
+<!-- Course 2 -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.08)] transition-all duration-300 group flex flex-col border border-outline-variant/20 hover:-translate-y-1">
+<div class="relative h-48 overflow-hidden bg-surface-dim">
+<img alt="Python code snippet on a computer monitor with shallow depth of field, illuminated by monitor glow in a dark room." class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A close-up, sharp image of Python programming code displayed on a high-resolution monitor. The screen glow is the primary light source, creating a moody, tech-centric atmosphere against a dark background. The composition highlights the syntax highlighting, conveying a sense of deep technical learning and modern software development." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYLN3ejx6jn3bdYgGLAfNqskySTvjG7lwypL1gHHYdzW6lc6MXwBzZYdHxuQ9kDjFpn9xbkaazU1nBopxFo5JNgLQ9sS-UtMHLWHZfLHrkummhMAh26uVkKUabHV24XkspBBPjlxYwUh3VFyZ3gmCrO6GI2AAOl-lzjpAQ_IKnxmmtZUBOxtA-lh0FZYTYdsrqmWJ4VIJZjC93FNqPJXALcsjqPcKIuzlfJG_x4XaIxxSnAlqkOuophNfP-w24r0EoG6OmwVbJQw"/>
+<div class="absolute top-sm left-sm bg-surface-container-lowest text-secondary px-xs py-1 rounded text-xs font-bold shadow-sm">Data Science</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Python for Beginners</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-md flex-grow">Start your programming journey with the most versatile and beginner-friendly language.</p>
+<div class="flex items-center gap-xs mb-md pb-md border-b border-outline-variant/20">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary font-bold text-xs">PS</div>
+<span class="font-label-sm text-label-sm text-on-surface">Priya Sharma</span>
+</div>
+<div class="flex justify-between items-center mb-md text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 8 Weeks</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-tertiary-container">star</span> 4.9 (3.4k)</span>
+</div>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-headline-lg text-headline-lg text-on-surface">₹2,999</span>
+<button class="bg-primary-container text-on-primary-container px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors w-full ml-sm text-center">Enroll Now</button>
+</div>
+</div>
+</div>
+<!-- Course 3 -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.08)] transition-all duration-300 group flex flex-col border border-outline-variant/20 hover:-translate-y-1">
+<div class="relative h-48 overflow-hidden bg-surface-dim">
+<img alt="Abstract rendering of an artificial intelligence brain concept with glowing neural network nodes." class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A stylized, modern 3D illustration representing artificial intelligence. It features a glowing, abstract network of nodes and connections in cool blue and violet tones, set against a pristine, light minimalist background. The imagery evokes advanced technology, machine learning, and futuristic innovation, fitting seamlessly into a clean, professional design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAadVOitHnqaRsRsbBQkqdjxa-7pjjPjM2CSKSateYzG-fXTbInFXKmtZ2wjj8eCkdCX38uSeznBd0HM5XY0AsPW_Re4sFACNJhzPH8Jkc_ow31oipq-a9UaghQdzIkdPNveACWh04TZ6Os-40oBC4q7okyZvVvdVOAJAA8GCT2D9MwPB_JB0p0NjhRr2myaiQjiJ7xuJGd5DIxynIPRjgibQ43F_5ZyBG5GeK-sym0MibcHY5H1gIML8Uq_3XOVb8ndkeOAucCmw"/>
+<div class="absolute top-sm left-sm bg-surface-container-lowest text-tertiary text-on-tertiary-container px-xs py-1 rounded text-xs font-bold shadow-sm">AI/ML</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">AI Bootcamp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-md flex-grow">Dive deep into machine learning algorithms, neural networks, and generative AI models.</p>
+<div class="flex items-center gap-xs mb-md pb-md border-b border-outline-variant/20">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold text-xs">DM</div>
+<span class="font-label-sm text-label-sm text-on-surface">David Miller</span>
+</div>
+<div class="flex justify-between items-center mb-md text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">schedule</span> 16 Weeks</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-tertiary-container">star</span> 4.7 (1.2k)</span>
+</div>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-headline-lg text-headline-lg text-on-surface">₹6,999</span>
+<button class="bg-primary-container text-on-primary-container px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors w-full ml-sm text-center">Enroll Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 1. Platform Statistics -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl bg-surface-container-low rounded-[20px] mb-xl">
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-md text-center">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 32px;">group</span>
+<span class="font-display-sm text-display-sm text-on-surface">50,000+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Learners</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 32px;">live_tv</span>
+<span class="font-display-sm text-display-sm text-on-surface">1,200+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Live Sessions</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 32px;">school</span>
+<span class="font-display-sm text-display-sm text-on-surface">250+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Mentors</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 32px;">public</span>
+<span class="font-display-sm text-display-sm text-on-surface">120+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Countries</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 32px;">star</span>
+<span class="font-display-sm text-display-sm text-on-surface">4.9</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Rating</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 32px;">task_alt</span>
+<span class="font-display-sm text-display-sm text-on-surface">96%</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Completion</span>
+</div>
+</div>
+</section>
+<!-- 2. Browse Categories -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Explore Our Categories</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-md">
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center hover:shadow-md transition-shadow cursor-pointer">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 40px;">code</span>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">Web Dev</h3>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center hover:shadow-md transition-shadow cursor-pointer">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 40px;">smart_toy</span>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">AI</h3>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center hover:shadow-md transition-shadow cursor-pointer">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 40px;">data_usage</span>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">Data Science</h3>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center hover:shadow-md transition-shadow cursor-pointer">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 40px;">design_services</span>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">UI/UX</h3>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center hover:shadow-md transition-shadow cursor-pointer">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 40px;">security</span>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">Cybersecurity</h3>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center hover:shadow-md transition-shadow cursor-pointer">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-size: 40px;">campaign</span>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">Marketing</h3>
+</div>
+</div>
+</section>
+<!-- 3. Featured Masterclasses -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Featured Masterclasses</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Masterclass 1 -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-md border border-outline-variant/20 flex flex-col">
+<div class="relative h-48 bg-surface-dim">
+<div class="absolute top-sm left-sm bg-error text-on-error px-xs py-1 rounded text-xs font-bold shadow-sm animate-pulse flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">fiber_manual_record</span> LIVE
+                </div>
+<div class="absolute top-sm right-sm bg-surface-container-lowest text-primary px-xs py-1 rounded text-xs font-bold shadow-sm">Design</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Advanced UI Patterns</h3>
+<div class="flex items-center gap-xs mb-md">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold">JD</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Jane Doe</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Lead Designer at TechCorp</div>
+</div>
+</div>
+<button class="mt-auto bg-primary text-on-primary px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-colors w-full">Register</button>
+</div>
+</div>
+<!-- Masterclass 2 -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-md border border-outline-variant/20 flex flex-col">
+<div class="relative h-48 bg-surface-dim">
+<div class="absolute top-sm left-sm bg-error text-on-error px-xs py-1 rounded text-xs font-bold shadow-sm animate-pulse flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">fiber_manual_record</span> LIVE
+                </div>
+<div class="absolute top-sm right-sm bg-surface-container-lowest text-secondary px-xs py-1 rounded text-xs font-bold shadow-sm">Engineering</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">System Design Architecture</h3>
+<div class="flex items-center gap-xs mb-md">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary font-bold">AS</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Alex Smith</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Staff Engineer</div>
+</div>
+</div>
+<button class="mt-auto bg-primary text-on-primary px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-colors w-full">Register</button>
+</div>
+</div>
+<!-- Masterclass 3 -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-md border border-outline-variant/20 flex flex-col">
+<div class="relative h-48 bg-surface-dim">
+<div class="absolute top-sm left-sm bg-error text-on-error px-xs py-1 rounded text-xs font-bold shadow-sm animate-pulse flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">fiber_manual_record</span> LIVE
+                </div>
+<div class="absolute top-sm right-sm bg-surface-container-lowest text-tertiary px-xs py-1 rounded text-xs font-bold shadow-sm">Product</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Product Strategy Masterclass</h3>
+<div class="flex items-center gap-xs mb-md">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary font-bold">MJ</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Mike Johnson</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">VP Product</div>
+</div>
+</div>
+<button class="mt-auto bg-primary text-on-primary px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-colors w-full">Register</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Why Learn With Lumina -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Why Learn With Lumina</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-sm text-3xl">cast_for_education</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Live Classes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Interactive sessions with real-time feedback.</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-sm text-3xl">psychology</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Experts</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Learn directly from industry practitioners.</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-sm text-3xl">integration_instructions</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Projects</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Build a portfolio with real-world scenarios.</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-sm text-3xl">video_library</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Recordings</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Access session recordings anytime.</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-sm text-3xl">workspace_premium</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Certificates</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Earn recognized credentials upon completion.</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-sm text-3xl">trending_up</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Career Support</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Resume reviews and interview prep.</p>
+</div>
+</div>
+</section>
+<!-- 5. Meet Our Mentors -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Meet Our Mentors</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Mentor 1 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-surface-dim mb-sm"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Sarah Lee</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Senior Frontend Dev</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">8+ years exp</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary">link</span>
+</div>
+</div>
+<!-- Mentor 2 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-surface-dim mb-sm"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Tom Harris</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Data Scientist</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">10+ years exp</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary">link</span>
+</div>
+</div>
+<!-- Mentor 3 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-surface-dim mb-sm"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Emily Chen</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">UX Director</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">12+ years exp</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary">link</span>
+</div>
+</div>
+<!-- Mentor 4 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-surface-dim mb-sm"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Mark Wilson</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Cloud Architect</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">15+ years exp</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary">link</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Learning Journey -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl bg-surface-container-low rounded-[20px]">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Your Learning Journey</h2>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between gap-md relative">
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-outline-variant/30 -z-10 transform -translate-y-1/2"></div>
+<div class="flex flex-col items-center bg-surface-container-lowest p-sm rounded-lg shadow-sm z-10 w-40 text-center">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center mb-2 font-bold">1</div>
+<span class="font-label-md text-label-md text-on-surface">Choose Course</span>
+</div>
+<div class="flex flex-col items-center bg-surface-container-lowest p-sm rounded-lg shadow-sm z-10 w-40 text-center">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center mb-2 font-bold">2</div>
+<span class="font-label-md text-label-md text-on-surface">Learn Live</span>
+</div>
+<div class="flex flex-col items-center bg-surface-container-lowest p-sm rounded-lg shadow-sm z-10 w-40 text-center">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center mb-2 font-bold">3</div>
+<span class="font-label-md text-label-md text-on-surface">Complete Projects</span>
+</div>
+<div class="flex flex-col items-center bg-surface-container-lowest p-sm rounded-lg shadow-sm z-10 w-40 text-center">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center mb-2 font-bold">4</div>
+<span class="font-label-md text-label-md text-on-surface">Earn Certificate</span>
+</div>
+<div class="flex flex-col items-center bg-surface-container-lowest p-sm rounded-lg shadow-sm z-10 w-40 text-center">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center mb-2 font-bold">5</div>
+<span class="font-label-md text-label-md text-on-surface">Build Your Career</span>
+</div>
+</div>
+</section>
+<!-- 7. Student Success Stories -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Student Success Stories</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Story 1 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Alice Walker</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Joined TechCorp</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">150% Salary Hike</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"The mentorship was invaluable."</p>
+</div>
+<!-- Story 2 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Bob Martin</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Joined StartupX</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">100% Salary Hike</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"Practical projects gave me confidence."</p>
+</div>
+<!-- Story 3 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Charlie Davis</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Joined MegaCorp</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">200% Salary Hike</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"Life-changing curriculum."</p>
+</div>
+<!-- Story 4 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Diana Ross</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Joined DesignStudio</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">120% Salary Hike</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"Amazing UI/UX instructors."</p>
+</div>
+<!-- Story 5 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Evan Wright</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Joined FinTech</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">180% Salary Hike</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"Cybersecurity concepts made simple."</p>
+</div>
+<!-- Story 6 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Fiona Green</h3>
+<p class="font-label-md text-label-md text-primary mb-xs">Joined AdAgency</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm">130% Salary Hike</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"Great marketing strategies taught."</p>
+</div>
+</div>
+</section>
+<!-- 8. Student Testimonials -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">What Our Students Say</h2>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-md space-y-md">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"The web dev course was fantastic. I learned so much in just a few weeks."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User A</p>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"Highly recommend the AI bootcamp. Complex topics were broken down perfectly. The instructor was always available for doubts."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User B</p>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"Great learning experience."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User C</p>
+</div>
+<!-- Review 4 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"The community is so supportive. Found study partners easily."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User D</p>
+</div>
+<!-- Review 5 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"Worth every penny. The career support team helped me revamp my resume."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User E</p>
+</div>
+<!-- Review 6 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"Best platform for upskilling."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User F</p>
+</div>
+<!-- Review 7 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"I loved the practical assignments. They really test your knowledge."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User G</p>
+</div>
+<!-- Review 8 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"The mentors are top-notch professionals."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User H</p>
+</div>
+<!-- Review 9 -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 break-inside-avoid">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-sm">"Transformative journey from beginner to pro."</p>
+<p class="font-label-md text-label-md text-on-surface font-bold">- User I</p>
+</div>
+</div>
+</section>
+<!-- 9. Pricing Plans -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-xl mb-xl">
+<div class="text-center mb-xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-sm">Pricing Plans</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md mb-lg">
+<!-- Starter -->
+<div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Starter</h3>
+<p class="font-display-md text-display-md text-primary mb-md">₹1,999</p>
+<ul class="space-y-sm mb-md flex-grow">
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Access to 1 Course</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Standard Support</li>
+</ul>
+<button class="bg-primary-container text-on-primary-container px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors w-full">Select Plan</button>
+</div>
+<!-- Professional -->
+<div class="bg-primary text-on-primary p-md rounded-[20px] shadow-lg border border-primary flex flex-col transform scale-105 z-10 relative"><div class="absolute top-0 right-0 bg-secondary text-on-secondary px-sm py-1 rounded-bl-lg rounded-tr-[20px] text-xs font-bold">Most Popular</div><h3 class="font-headline-md text-headline-md text-on-primary mb-xs">Professional</h3><p class="font-display-md text-display-md text-on-primary mb-md">₹4,999<span class="text-sm font-normal opacity-80">/mo</span></p><ul class="space-y-sm mb-md flex-grow"><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-on-primary text-sm">check</span> Access to All Courses</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-on-primary text-sm">check</span> Priority Support</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-on-primary text-sm">check</span> Certification</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-on-primary text-sm">check</span> Community Access</li></ul><button class="bg-surface-container-lowest text-primary px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-primary-fixed transition-colors w-full">Select Plan</button></div><div class="bg-surface-container-lowest p-md rounded-[20px] shadow-sm border border-outline-variant/20 flex flex-col"><h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Ultimate</h3><p class="font-display-md text-display-md text-primary mb-md">₹8,999<span class="text-sm font-normal text-on-surface-variant">/mo</span></p><ul class="space-y-sm mb-md flex-grow"><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Unlimited Courses</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> 1-on-1 Mentorship</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Career Guidance</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Interview Prep</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Resume Reviews</li><li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Exclusive Workshops</li></ul><button class="bg-primary-container text-on-primary-container px-sm py-xs rounded-lg font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors w-full">Select Plan</button></div></div></section></main></body></html>
